@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
   <metadata>
     <id>DigitalPersona.NET</id>
-    <version>1.4.0</version>
+    <version>1.4.1</version>
     <title>DigitalPersona.NET</title>
     <authors>Fahmi L. Ramdhani</authors>
     <owners>Fahmi L. Ramdhani</owners>
@@ -18,6 +18,9 @@
 	  <group targetFramework="net46"></group>
 	  <group targetFramework="net47"></group>
 	  <group targetFramework="net48"></group>
+	  <group targetFramework="net8.0-windows7.0"></group>
+	  <group targetFramework="net10.0-windows7.0"></group>
+	  <group targetFramework="net11.0-windows7.0"></group>
     </dependencies>
   </metadata>
   <files>
@@ -26,5 +29,8 @@
 	<file src="lib\*.dll" target="lib\net46" />
 	<file src="lib\*.dll" target="lib\net47" />
 	<file src="lib\*.dll" target="lib\net48" />
+	<file src="lib\*.dll" target="lib\net8.0-windows7.0" />
+	<file src="lib\*.dll" target="lib\net10.0-windows7.0" />
+	<file src="lib\*.dll" target="lib\net11.0-windows7.0" />
   </files>
 </package>
